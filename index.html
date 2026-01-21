@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ตารางงวดชำระค่าแรง (อิงรายการ)</title>
+<style>
+  :root {
+    --bg:#0b1220;
+    --card:#121b2f;
+    --muted:#a9b5d1;
+    --text:#eaf0ff;
+    --line:#243254;
+    --accent:#7aa2ff;
+    --ok:#2ee59d;
+  }
+  body {
+    margin:0; font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(180deg, #0b1220 0%, #070c16 100%);
+    color: var(--text);
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 42px; }
+  header {
+    display:flex; gap:14px; align-items:flex-start; justify-content:space-between; flex-wrap:wrap;
+    margin-bottom: 18px;
+  }
+  h1 { font-size: 22px; margin:0; letter-spacing: .2px; }
+  .meta { color: var(--muted); font-size: 13px; }
+  .total {
+    background: rgba(122,162,255,.14);
+    border:1px solid rgba(122,162,255,.22);
+    padding: 10px 12px; border-radius: 14px; min-width: 240px;
+  }
+  .total strong { display:block; font-size: 18px; margin-top:4px; }
+  .grid { display:grid; grid-template-columns: repeat(12, 1fr); gap: 12px; }
+  .card {
+    grid-column: span 12;
+    background: rgba(18,27,47,.92);
+    border: 1px solid rgba(36,50,84,.9);
+    border-radius: 18px;
+    padding: 14px 14px 12px;
+    box-shadow: 0 12px 30px rgba(0,0,0,.25);
+  }
+  .row { display:flex; align-items:flex-start; justify-content:space-between; gap: 10px; }
+  .badge {
+    display:inline-flex; align-items:center; gap:8px;
+    padding: 6px 10px; border-radius: 999px;
+    background: rgba(46,229,157,.14);
+    border: 1px solid rgba(46,229,157,.22);
+    color: var(--text); font-weight: 700; font-size: 12px;
+  }
+  .amt { font-size: 18px; font-weight: 800; }
+  .muted { color: var(--muted); font-size: 13px; line-height: 1.4; }
+  .bar {
+    margin-top: 10px;
+    height: 10px; border-radius: 999px;
+    background: rgba(169,181,209,.12);
+    overflow:hidden; border: 1px solid rgba(36,50,84,.9);
+  }
+  .bar > span {
+    display:block; height:100%;
+    width: 0%;
+    background: linear-gradient(90deg, rgba(122,162,255,.9), rgba(46,229,157,.85));
+  }
+  ul { margin: 10px 0 0; padding-left: 18px; }
+  li { margin: 6px 0; }
+  .foot {
+    margin-top: 16px;
+    color: var(--muted); font-size: 12px;
+    border-top: 1px dashed rgba(36,50,84,.9);
+    padding-top: 10px;
+  }
+  @media (min-width: 860px){
+    .card { grid-column: span 6; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>ตารางงวดชำระค่าแรง (อิงรายการตามใบเสนอราคา)</h1>
+      <div class="meta">อัปเดต: 2026-01-21 • แนะนำจ่ายเมื่อ “ตรวจรับผ่าน” ตามเงื่อนไขของแต่ละงวด</div>
+    </div>
+    <div class="total">
+      <div class="meta">ยอดรวมทั้งหมด</div>
+      <strong>109,760 บาท</strong>
+      <div class="meta">งวดสุดท้ายเป็นเงินคุมงาน/แก้ defect (~5%)</div>
+    </div>
+  </header>
+
+  <div class="grid">
+
+    <section class="card">
+      <div class="row">
+        <div>
+          <div class="badge">งวดที่ 1</div>
+          <div style="margin-top:8px; font-weight:800;">เริ่มงาน + รื้อ/เตรียมพื้นที่ + มัดจำเสาเข็ม</div>
+        </div>
+        <div class="amt">11,500 บาท</div>
+      </div>
+      <div class="bar"><span style="width:26%;"></span></div>
+      <div class="muted" style="margin-top:10px;"><strong>เงื่อนไขก่อนจ่าย:</strong> ช่างเข้าหน้างานจริง + รื้อพื้นเสร็จ + เครื่องเสาเข็มเริ่มงาน</div>
+      <div style="margin-top:10px;">
+        <div class="muted"><strong>รายการย่อยในงวดนี้</strong></div>
+        <ul><li><strong>แยกพื้นเก่า/ขนทิ้ง</strong> — 1,500 บาท <span class='muted'>(จ่ายหลังรื้อเสร็จ)</span></li>
+<li><strong>เสาเข็มไมโครไพล์ I18 (มัดจำเริ่มงาน 50%)</strong> — 10,000 บาท <span class='muted'>(เริ่มงานเสาเข็ม/เครื่องเข้าหน้างาน)</span></li></ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="row">
+        <div>
+          <div class="badge">งวดที่ 2</div>
+          <div style="margin-top:8px; font-weight:800;">เสาเข็มเสร็จ + เริ่มฐานราก/คาน (งานเหล็ก/แบบ)</div>
+        </div>
+        <div class="amt">17,520 บาท</div>
+      </div>
+      <div class="bar"><span style="width:39%;"></span></div>
+      <div class="muted" style="margin-top:10px;"><strong>เงื่อนไขก่อนจ่าย:</strong> ตอก/เจาะเข็มครบ + ระดับ/แนวผ่าน + งานเหล็ก/แบบฟุตติ้ง-คานเริ่มขึ้นรูป</div>
+      <div style="margin-top:10px;">
+        <div class="muted"><strong>รายการย่อยในงวดนี้</strong></div>
+        <ul><li><strong>เสาเข็มไมโครไพล์ I18 (ส่วนที่เหลือ)</strong> — 10,000 บาท <span class='muted'>(ตอก/เจาะครบ ตรวจรับ)</span></li>
+<li><strong>ฟุตติ้ง (เริ่มงาน 40%)</strong> — 2,000 บาท <span class='muted'>(เหล็ก/แบบเริ่มขึ้นรูป)</span></li>
+<li><strong>คาน (เริ่มงาน 40%)</strong> — 5,520 บาท <span class='muted'>(เหล็ก/แบบเริ่มขึ้นรูป)</span></li></ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="row">
+        <div>
+          <div class="badge">งวดที่ 3</div>
+          <div style="margin-top:8px; font-weight:800;">หล่อฐานราก/คาน + โครงเหล็กเริ่มขึ้นรูป + เตรียมเทพื้น/ฉาบ</div>
+        </div>
+        <div class="amt">22,160 บาท</div>
+      </div>
+      <div class="bar"><span style="width:50%;"></span></div>
+      <div class="muted" style="margin-top:10px;"><strong>เงื่อนไขก่อนจ่าย:</strong> หล่อฐานราก/คานเสร็จตามแบบ + โครงเหล็กเริ่มติดตั้งจริง + พื้น/ฉาบเริ่มทำ</div>
+      <div style="margin-top:10px;">
+        <div class="muted"><strong>รายการย่อยในงวดนี้</strong></div>
+        <ul><li><strong>ฟุตติ้ง (ส่วนที่เหลือ 60%)</strong> — 3,000 บาท <span class='muted'>(หล่อเสร็จ/ถอดแบบตามเหมาะสม)</span></li>
+<li><strong>คาน (ส่วนที่เหลือ 60%)</strong> — 8,280 บาท <span class='muted'>(หล่อเสร็จ/ถอดแบบตามเหมาะสม)</span></li>
+<li><strong>เทพื้น 10 cm (เตรียมงาน 40%)</strong> — 3,040 บาท <span class='muted'>(เตรียมพื้นที่/แบบ/เหล็ก)</span></li>
+<li><strong>ต่อฉาบ 15.5 ตร.ม. (เริ่มงาน 40%)</strong> — 5,280 บาท <span class='muted'>(เริ่มฉาบจริง)</span></li>
+<li><strong>เชื่อมโครงฯ (เริ่มงาน 40%)</strong> — 800 บาท <span class='muted'>(เริ่มงานเชื่อม/ตั้งโครง)</span></li>
+<li><strong>เชื่อมต่อโครงสร้างเหล็ก (เริ่มงาน 40%)</strong> — 1,760 บาท <span class='muted'>(เริ่มงานเชื่อมต่อ)</span></li></ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="row">
+        <div>
+          <div class="badge">งวดที่ 4</div>
+          <div style="margin-top:8px; font-weight:800;">เทพื้นจริง + งานฉาบจบ + งานระบบ/หลังคา/พื้น/ไฟ/โคม (งานหลัก)</div>
+        </div>
+        <div class="amt">44,080 บาท</div>
+      </div>
+      <div class="bar"><span style="width:100%;"></span></div>
+      <div class="muted" style="margin-top:10px;"><strong>เงื่อนไขก่อนจ่าย:</strong> งานหลักใช้งานได้จริง: พื้นเทเสร็จ + น้ำไม่รั่ว(ทดสอบ) + ไฟติดครบ + รางน้ำครบ</div>
+      <div style="margin-top:10px;">
+        <div class="muted"><strong>รายการย่อยในงวดนี้</strong></div>
+        <ul><li><strong>เทพื้น 10 cm (ส่วนที่เหลือ 60%)</strong> — 4,560 บาท <span class='muted'>(เทเสร็จ/ผิวเรียบตามตกลง)</span></li>
+<li><strong>ต่อฉาบ (ส่วนที่เหลือ 60%)</strong> — 7,920 บาท <span class='muted'>(ฉาบจบ/ผิวพร้อมทาสี)</span></li>
+<li><strong>เชื่อมโครงฯ (ส่วนที่เหลือ 60%)</strong> — 1,200 บาท <span class='muted'>(โครงแน่น/ได้ฉาก)</span></li>
+<li><strong>เชื่อมต่อโครงสร้างเหล็ก (ส่วนที่เหลือ 60%)</strong> — 2,640 บาท <span class='muted'>(จุดเชื่อมครบ)</span></li>
+<li><strong>ต่อรางน้ำ</strong> — 2,000 บาท <span class='muted'>(รางน้ำติดตั้ง/ทดสอบไหล)</span></li>
+<li><strong>วางท่อ 6 นิ้ว + ท่อ 3 ลูก (ตามใบเสนอ)</strong> — 8,500 บาท <span class='muted'>(ทดสอบการไหล/ไม่มีรั่ว)</span></li>
+<li><strong>วางท่อน้ำดี + น้ำทิ้ง</strong> — 1,500 บาท <span class='muted'>(ทดสอบน้ำ/ไม่มีรั่ว)</span></li>
+<li><strong>ปูกระเบื้องพื้น</strong> — 3,060 บาท <span class='muted'>(พื้นไม่โยก/แนวเรียบ)</span></li>
+<li><strong>เดินไฟ 2 จุด</strong> — 1,700 บาท <span class='muted'>(ไฟใช้งานได้จริง)</span></li>
+<li><strong>เปลี่ยนโคมไฟ/งานไฟรวม</strong> — 11,000 บาท <span class='muted'>(โคมติดตั้ง/ทำงานครบ)</span></li></ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="row">
+        <div>
+          <div class="badge">งวดที่ 5</div>
+          <div style="margin-top:8px; font-weight:800;">งานสีเสร็จ (รับงานรอบแรก)</div>
+        </div>
+        <div class="amt">9,012 บาท</div>
+      </div>
+      <div class="bar"><span style="width:20%;"></span></div>
+      <div class="muted" style="margin-top:10px;"><strong>เงื่อนไขก่อนจ่าย:</strong> ทาสีครบตามพื้นที่ + เก็บขอบ/มุมพอรับได้ (ยังเหลือแก้งานได้)</div>
+      <div style="margin-top:10px;">
+        <div class="muted"><strong>รายการย่อยในงวดนี้</strong></div>
+        <ul><li><strong>ทาสีฝ้า</strong> — 3,000 บาท <span class='muted'>(ทาสีครบ)</span></li>
+<li><strong>ทาสีผนังปูน (จ่ายบางส่วน)</strong> — 4,512 บาท <span class='muted'>(ทาสีครบ/รอบแรก)</span></li>
+<li><strong>ทาสีโครงเหล็กเก่า</strong> — 1,500 บาท <span class='muted'>(ทาสีครบ)</span></li></ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="row">
+        <div>
+          <div class="badge">งวดที่ 6</div>
+          <div style="margin-top:8px; font-weight:800;">ส่งมอบงาน + แก้ defect จบ (เงินคุมงาน ~5%)</div>
+        </div>
+        <div class="amt">5,488 บาท</div>
+      </div>
+      <div class="bar"><span style="width:12%;"></span></div>
+      <div class="muted" style="margin-top:10px;"><strong>เงื่อนไขก่อนจ่าย:</strong> ตรวจรับรอบสุดท้ายผ่าน + แก้ defect ครบ (แนะนำกันไว้ 7 วันหลังใช้งานจริง)</div>
+      <div style="margin-top:10px;">
+        <div class="muted"><strong>รายการย่อยในงวดนี้</strong></div>
+        <ul><li><strong>เงินคุมงาน/แก้ไขงาน (Retention ~5%)</strong> — 5,488 บาท <span class='muted'>(จ่ายเมื่อแก้ defect ครบ)</span></li></ul>
+      </div>
+    </section>
+
+  </div>
+
+  <div class="foot">
+    <div><strong>ข้อแนะนำ:</strong> จ่ายตามงวดเมื่อ “งานเสร็จตามเงื่อนไข” และเก็บหลักฐาน (รูป/วิดีโอ/ใบส่งของ) ทุกงวด</div>
+    <div>เอกสารนี้เป็นการประมาณการ/แนวทางการจ่ายเงินเพื่อควบคุมความเสี่ยง ไม่ใช่สัญญาก่อสร้าง</div>
+  </div>
+</div>
+</body>
+</html>
